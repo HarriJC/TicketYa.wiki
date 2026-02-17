@@ -6,6 +6,6 @@ Software de creación y venta de boletos para eventos deportivos, conciertos, te
 |-------------|------------------------------------------|--------------|
 | Ing Harri  | harrison-jaramilloc@unilibre.edu.co      | Desarrollador |
 | Ing Samuel | Samuel-neirar@unilibre.edu.co            | Desarrollador |
-| Ms Vinni   |                                          | Asesor        |
+| Ms Vinni   | giovanni.briceno@unilibre.edu.co         | Asesor        |
 
 Universidad Libre de Colombia - 2026
