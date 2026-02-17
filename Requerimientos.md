@@ -1,3 +1,4 @@
+requerimientos funcionales:
 1.Como usuario deseo crear un evento con los siguientes datos : hora, nombre del evento , fecha, lugar, numero de boletas( máximo 10.000), patrocinador, valor y numero de boletos po8ur cada sección(solo 3 secciones).
 
 2.Como usuario quiero comprar boletas para un evento, los datos requeridos son: nombre de evento, zona y numero de boletas. Al momento de la compra el usuario debe digitar nombre y cedula; la aplicación debe permitir elegir método de pago: tarjeta crédito/debito o pse. Un usuario puede comprar boletos de diferentes zonas pero máximo 10 boletos por persona.
