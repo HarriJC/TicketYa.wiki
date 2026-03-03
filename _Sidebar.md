@@ -2,4 +2,4 @@
 
 [Prototipo](-Prototipo-)
 
-[Diagrama de clases](Diagrama de clases)
+[Diagrama_de_clases](Diagrama_de_clases)
