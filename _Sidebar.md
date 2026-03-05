@@ -4,7 +4,7 @@
 
 > [Prototipo](-prototipo-)
 
-[Historias_de_usuario](Historias_de_usuario)
+> [Historias_de_usuario](Historias_de_usuario)
 
 --
 
