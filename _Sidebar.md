@@ -1,4 +1,4 @@
-Analisis
+**Analisis**
 
 [requerimientos](requerimientos)
 
@@ -8,7 +8,7 @@ Analisis
 
 --
 
-Diseño UML
+**Diagramas de clase**
 
 [Diagrama_de_clases](Diagrama_de_clases)
 
