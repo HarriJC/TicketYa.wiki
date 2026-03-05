@@ -4,4 +4,4 @@
 
 [Diagrama_de_clases](Diagrama_de_clases)
 
-[Historias de usuario](Historias de usuario)
+[Historias_de_usuario](Historias_de_usuario)
