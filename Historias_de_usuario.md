@@ -12,3 +12,9 @@
 | [HU-10](#hu-10) | Cancelar evento | M | Media | @harrijc |
 | [HU-11](#hu-11) | Máximo de boletas | S | Media | @samzz10 |
 | [HU-12](#hu-12) | Definir precios | S | Media | @harrijc |
+
+## HU-01
+**Descripción:**  
+Como usuario quiero que la aplicación me permita apartar mis boletas con una fecha límite de pago.
+
+---
