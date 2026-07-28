@@ -11,6 +11,4 @@
 
 > [Diagrama_de_clases](Diagrama_de_clases)
 
----
-**Versiones**
->[Casos_de_uso](Casos_de_uso)
+
